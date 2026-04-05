@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyFlow — Học thông minh hơn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== LANDING PAGE ===================== -->
+<div id="landingPage">
+
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">📚 StudyFlow</a>
+    <ul class="nav__links">
+      <li><a href="#features">Tính năng</a></li>
+      <li><a href="#how">Cách dùng</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="btn btn--ghost-dark" id="loginBtn">Đăng nhập</button>
+      <button class="btn btn--primary" id="registerBtn">Dùng miễn phí</button>
+    </div>
+    <button class="nav__burger" id="burger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features" class="mobile-link">Tính năng</a></li>
+      <li><a href="#how" class="mobile-link">Cách dùng</a></li>
+      <li><button class="mobile-link btn-link" id="mobileLoginBtn">Đăng nhập</button></li>
+      <li><button class="mobile-link btn-link" id="mobileRegisterBtn">Đăng ký miễn phí</button></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__shapes">
+      <div class="shape s1"></div><div class="shape s2"></div><div class="shape s3"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <div class="hero__chip slide-up">🎯 Dành cho học sinh & sinh viên Việt Nam</div>
+        <h1 class="hero__title slide-up">Học thông minh hơn,<br/><span class="grad-text">không phải chăm hơn.</span></h1>
+        <p class="hero__sub slide-up">StudyFlow giúp bạn lập kế hoạch học tập, theo dõi tiến độ và duy trì động lực — miễn phí hoàn toàn.</p>
+        <div class="hero__ctas slide-up">
+          <button class="btn btn--primary btn--lg" id="heroRegisterBtn">Bắt đầu miễn phí →</button>
+          <a href="#how" class="btn btn--ghost btn--lg">Xem cách hoạt động</a>
+        </div>
+        <div class="hero__proof slide-up">
+          <div class="avatars">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&q=80&auto=format&fit=crop" alt="u"/>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&q=80&auto=format&fit=crop" alt="u"/>
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&q=80&auto=format&fit=crop" alt="u"/>
+          </div>
+          <p><strong>12.000+</strong> học sinh đang dùng mỗi ngày ⭐ 4.9/5</p>
+        </div>
+      </div>
+      <div class="hero__mockup slide-up">
+        <div class="mockup-card">
+          <div class="mockup-top"><span class="m-dot r"></span><span class="m-dot y"></span><span class="m-dot g"></span><span class="m-label">StudyFlow</span></div>
+          <div class="mockup-body">
+            <p class="m-greet">Chào buổi sáng! ☀️</p>
+            <div class="m-prog-wrap"><div class="m-prog-label"><span>Hôm nay</span><span class="m-prog-val">68%</span></div><div class="m-prog-bar"><div class="m-prog-fill"></div></div></div>
+            <div class="m-tasks">
+              <div class="m-task done"><span class="m-chk">✓</span><span>Toán — Đạo hàm</span><span class="m-tag t-math">Toán</span></div>
+              <div class="m-task active"><span class="m-chk pulse">◉</span><span>Vật lý — Điện từ</span><span class="m-tag t-phy">Lý</span></div>
+              <div class="m-task"><span class="m-chk empty">○</span><span>Hóa học — Chương 3</span><span class="m-tag t-chem">Hóa</span></div>
+            </div>
+            <div class="m-pomo"><span>🍅</span><div><small>Pomodoro</small><strong id="landingTimer">23:14</strong></div></div>
+          </div>
+        </div>
+        <div class="float-b fb1"><span>🔥</span><div><strong>7 ngày</strong><small>Streak</small></div></div>
+        <div class="float-b fb2"><span>📈</span><div><strong>+32%</strong><small>Hiệu suất</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="lp-section" id="features">
+    <div class="container">
+      <div class="sec-hd reveal"><p class="sec-label">Tính năng</p><h2 class="sec-title">Mọi thứ bạn cần để <span class="grad-text">học hiệu quả.</span></h2></div>
+      <div class="feat-grid">
+        <div class="feat-card reveal"><span class="feat-ico">📅</span><h3>Lập kế hoạch thông minh</h3><p>Thêm môn học, đặt thời gian và để StudyFlow nhắc bạn đúng lúc.</p></div>
+        <div class="feat-card reveal"><span class="feat-ico">🍅</span><h3>Pomodoro Timer</h3><p>Học 25 phút, nghỉ 5 phút. Tập trung tối đa, không mệt mỏi.</p></div>
+        <div class="feat-card reveal"><span class="feat-ico">📊</span><h3>Theo dõi tiến độ</h3><p>Xem bạn đã học bao nhiêu giờ và streak học tập của mình.</p></div>
+        <div class="feat-card reveal"><span class="feat-ico">🏆</span><h3>Gamification</h3><p>Kiếm điểm, duy trì streak và leo bảng xếp hạng cùng bạn bè.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="lp-section lp-section--dark" id="how">
+    <div class="container">
+      <div class="sec-hd reveal"><p class="sec-label" style="color:var(--accent)">Cách hoạt động</p><h2 class="sec-title" style="color:#fff">Bắt đầu chỉ trong <span class="grad-text">3 bước.</span></h2></div>
+      <div class="how-grid">
+        <div class="how-step reveal"><div class="how-num">01</div><h3>Tạo tài khoản</h3><p>Đăng ký miễn phí bằng email trong 30 giây.</p></div>
+        <div class="how-arrow reveal">→</div>
+        <div class="how-step reveal"><div class="how-num">02</div><h3>Thêm lịch học</h3><p>Nhập môn học, thời gian và mức độ ưu tiên.</p></div>
+        <div class="how-arrow reveal">→</div>
+        <div class="how-step reveal"><div class="how-num">03</div><h3>Học & theo dõi</h3><p>Mở app, học theo kế hoạch và xem tiến độ mỗi ngày.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="lp-cta">
+    <div class="container">
+      <div class="lp-cta__inner reveal">
+        <h2>Sẵn sàng học thông minh hơn chưa?</h2>
+        <p>Miễn phí hoàn toàn. Không cần thẻ tín dụng.</p>
+        <button class="btn btn--primary btn--lg" id="ctaRegisterBtn">Bắt đầu ngay miễn phí →</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="lp-footer">
+    <div class="container">
+      <span>📚 StudyFlow</span>
+      <p>© 2026 StudyFlow. Miễn phí cho tất cả học sinh.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ===================== AUTH MODAL ===================== -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal">
+    <button class="modal__close" id="modalClose">✕</button>
+    <div class="modal__logo">📚 StudyFlow</div>
+    <div class="modal__tabs">
+      <button class="modal__tab active" data-tab="login">Đăng nhập</button>
+      <button class="modal__tab" data-tab="register">Đăng ký</button>
+    </div>
+
+    <form id="loginForm" class="auth-form">
+      <h2>Chào mừng trở lại!</h2>
+      <div class="form-field"><label>Email</label><input type="email" id="loginEmail" placeholder="email@example.com" required/></div>
+      <div class="form-field"><label>Mật khẩu</label>
+        <div class="pw-wrap"><input type="password" id="loginPw" placeholder="••••••••" required/><button type="button" class="pw-eye" id="pwEye">👁</button></div>
+      </div>
+      <p class="auth-err" id="loginErr"></p>
+      <button type="submit" class="btn btn--primary btn--full">Đăng nhập</button>
+      <p class="auth-switch">Chưa có tài khoản? <button type="button" class="link-btn" data-tab="register">Đăng ký ngay</button></p>
+    </form>
+
+    <form id="registerForm" class="auth-form hidden">
+      <h2>Tạo tài khoản miễn phí</h2>
+      <div class="form-field"><label>Họ và tên</label><input type="text" id="regName" placeholder="Nguyễn Văn A" required/></div>
+      <div class="form-field"><label>Email</label><input type="email" id="regEmail" placeholder="email@example.com" required/></div>
+      <div class="form-field"><label>Mật khẩu</label><input type="password" id="regPw" placeholder="Tối thiểu 6 ký tự" required/></div>
+      <p class="auth-err" id="regErr"></p>
+      <button type="submit" class="btn btn--primary btn--full">Tạo tài khoản</button>
+      <p class="auth-switch">Đã có tài khoản? <button type="button" class="link-btn" data-tab="login">Đăng nhập</button></p>
+    </form>
+  </div>
+</div>
+
+<!-- ===================== DASHBOARD ===================== -->
+<div id="dashboard" class="hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__logo">📚 StudyFlow</div>
+    <button class="sb-home-btn" id="goHomeBtn">← Về trang chủ</button>
+    <nav class="sidebar__nav">
+      <button class="sb-btn active" data-view="today">🏠 Hôm nay</button>
+      <button class="sb-btn" data-view="schedule">📅 Lịch học</button>
+      <button class="sb-btn" data-view="pomodoro">🍅 Pomodoro</button>
+      <button class="sb-btn" data-view="stats">📊 Thống kê</button>
+    </nav>
+    <div class="sidebar__user" id="sidebarUser">
+      <div class="sb-avatar" id="sbAvatar">A</div>
+      <div><strong id="sbName">Người dùng</strong><small>Học sinh</small></div>
+      <button class="logout-btn" id="logoutBtn" title="Đăng xuất">⏻</button>
+    </div>
+  </aside>
+
+  <main class="dash-main">
+    <header class="dash-header">
+      <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+      <div class="dash-header__info">
+        <h1 id="viewTitle">Hôm nay</h1>
+        <p id="viewDate"></p>
+      </div>
+      <div class="dash-header__streak">
+        <span>🔥</span><strong id="streakCount">0</strong><small>ngày streak</small>
+      </div>
+    </header>
+
+    <!-- VIEW: TODAY -->
+    <div class="view" id="viewToday">
+      <div class="today-grid">
+        <div class="today-left">
+          <div class="card">
+            <div class="card-hd"><h3>Nhiệm vụ hôm nay</h3><button class="btn-add" id="addTaskTodayBtn">+ Thêm</button></div>
+            <div id="todayTaskList" class="task-list"></div>
+            <div class="today-progress">
+              <div class="prog-label"><span>Tiến độ</span><span id="todayProgVal">0%</span></div>
+              <div class="prog-bar"><div class="prog-fill" id="todayProgFill"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="today-right">
+          <div class="card pomo-card">
+            <h3>🍅 Pomodoro</h3>
+            <div class="pomo-display" id="pomoDisplay">25:00</div>
+            <div class="pomo-mode-btns">
+              <button class="pomo-mode active" data-min="25">Học (25p)</button>
+              <button class="pomo-mode" data-min="5">Nghỉ (5p)</button>
+              <button class="pomo-mode" data-min="15">Nghỉ dài (15p)</button>
+            </div>
+            <div class="pomo-controls">
+              <button class="btn btn--primary" id="pomoStartBtn">▶ Bắt đầu</button>
+              <button class="btn btn--outline" id="pomoResetBtn">↺ Reset</button>
+            </div>
+            <p class="pomo-session">Phiên hôm nay: <strong id="pomoSessions">0</strong> 🍅</p>
+          </div>
+          <div class="card">
+            <h3>📈 Tuần này</h3>
+            <div class="week-bars" id="weekBars"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW: SCHEDULE -->
+    <div class="view hidden" id="viewSchedule">
+      <div class="card">
+        <div class="card-hd">
+          <h3>Lịch học của tôi</h3>
+          <button class="btn btn--primary" id="openAddScheduleBtn">+ Thêm lịch học</button>
+        </div>
+        <div id="scheduleList" class="schedule-list"></div>
+      </div>
+    </div>
+
+    <!-- VIEW: POMODORO -->
+    <div class="view hidden" id="viewPomodoro">
+      <div class="pomo-full-wrap">
+        <div class="card pomo-full-card">
+          <h2>🍅 Pomodoro Timer</h2>
+          <p class="pomo-full-sub">Tập trung học 25 phút, nghỉ 5 phút. Lặp lại 4 lần.</p>
+          <div class="pomo-full-ring">
+            <div class="pomo-full-display" id="pomoFullDisplay">25:00</div>
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(79,70,229,.15)" stroke-width="8"/><circle cx="60" cy="60" r="54" fill="none" stroke="url(#pg)" stroke-width="8" stroke-linecap="round" stroke-dasharray="339.3" id="pomoRing" stroke-dashoffset="0" transform="rotate(-90 60 60)"/><defs><linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient></defs></svg>
+          </div>
+          <div class="pomo-mode-btns">
+            <button class="pomo-mode active" data-min="25">Học (25p)</button>
+            <button class="pomo-mode" data-min="5">Nghỉ ngắn (5p)</button>
+            <button class="pomo-mode" data-min="15">Nghỉ dài (15p)</button>
+          </div>
+          <div class="pomo-controls pomo-controls--big">
+            <button class="btn btn--primary btn--lg" id="pomoFullStartBtn">▶ Bắt đầu</button>
+            <button class="btn btn--outline btn--lg" id="pomoFullResetBtn">↺ Reset</button>
+          </div>
+          <p class="pomo-session">Phiên hôm nay: <strong id="pomoFullSessions">0</strong> 🍅 &nbsp;|&nbsp; Tổng: <strong id="pomoTotalSessions">0</strong> 🍅</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW: STATS -->
+    <div class="view hidden" id="viewStats">
+      <div class="stats-grid">
+        <div class="card stat-card"><div class="stat-ico">📚</div><div class="stat-num" id="statTotalSubjects">0</div><p>Môn học</p></div>
+        <div class="card stat-card"><div class="stat-ico">✅</div><div class="stat-num" id="statDoneTasks">0</div><p>Nhiệm vụ hoàn thành</p></div>
+        <div class="card stat-card"><div class="stat-ico">🍅</div><div class="stat-num" id="statPomoTotal">0</div><p>Pomodoro tổng</p></div>
+        <div class="card stat-card"><div class="stat-ico">🔥</div><div class="stat-num" id="statStreak">0</div><p>Streak hiện tại</p></div>
+      </div>
+      <div class="card" style="margin-top:24px">
+        <h3 style="margin-bottom:20px">Lịch sử học tập (7 ngày)</h3>
+        <div class="week-bars week-bars--big" id="weekBarsBig"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ADD SCHEDULE MODAL -->
+<div class="modal-overlay" id="scheduleModal">
+  <div class="modal modal--sm">
+    <button class="modal__close" id="scheduleModalClose">✕</button>
+    <h2 class="modal__title2">Thêm lịch học</h2>
+    <form id="scheduleForm">
+      <div class="form-field"><label>Tên môn học</label><input type="text" id="subjectName" placeholder="VD: Toán, Anh văn..." required/></div>
+      <div class="form-row2">
+        <div class="form-field"><label>Ngày</label><input type="date" id="scheduleDate" required/></div>
+        <div class="form-field"><label>Giờ bắt đầu</label><input type="time" id="scheduleTime" required/></div>
+      </div>
+      <div class="form-field"><label>Thời lượng (phút)</label><input type="number" id="scheduleDuration" placeholder="60" min="5" max="480" required/></div>
+      <div class="form-field"><label>Ghi chú</label><input type="text" id="scheduleNote" placeholder="Nội dung cần học..."/></div>
+      <div class="form-field"><label>Màu</label>
+        <div class="color-picker" id="colorPicker">
+          <span class="color-opt selected" data-color="#4f46e5" style="background:#4f46e5"></span>
+          <span class="color-opt" data-color="#06b6d4" style="background:#06b6d4"></span>
+          <span class="color-opt" data-color="#10b981" style="background:#10b981"></span>
+          <span class="color-opt" data-color="#f59e0b" style="background:#f59e0b"></span>
+          <span class="color-opt" data-color="#ef4444" style="background:#ef4444"></span>
+          <span class="color-opt" data-color="#8b5cf6" style="background:#8b5cf6"></span>
+        </div>
+      </div>
+      <button type="submit" class="btn btn--primary btn--full">Lưu lịch học</button>
+    </form>
+  </div>
+</div>
+
+<!-- ADD TASK MODAL -->
+<div class="modal-overlay" id="taskModal">
+  <div class="modal modal--sm">
+    <button class="modal__close" id="taskModalClose">✕</button>
+    <h2 class="modal__title2">Thêm nhiệm vụ hôm nay</h2>
+    <form id="taskForm">
+      <div class="form-field"><label>Tên nhiệm vụ</label><input type="text" id="taskName" placeholder="VD: Ôn tập Toán chương 3" required/></div>
+      <div class="form-field"><label>Môn học</label><input type="text" id="taskSubject" placeholder="VD: Toán"/></div>
+      <div class="form-field"><label>Thời gian ước tính (phút)</label><input type="number" id="taskDuration" placeholder="30" min="5"/></div>
+      <button type="submit" class="btn btn--primary btn--full">Thêm nhiệm vụ</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
